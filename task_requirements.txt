@@ -1,0 +1,6 @@
+# Python packages the task container lacks, installed there offline before the agent starts
+# (serve.py prepare_task). One wheel per line as `name @ url#sha256=hash`; install.sh downloads
+# and checks them into task_wheels/. Only packages whose dependencies the container already has
+# (installed with --no-deps): pandas 3.1.2 needs numpy>=2.0.2 and python-dateutil>=2.9 (container:
+# numpy 2.2.6, python-dateutil 2.9.0.post0; tzdata only on Windows).
+pandas @ https://files.pythonhosted.org/packages/b3/23/bbcf4ce35c6d19c4b124a988bb7826ce524725468c714e2c25509809cecc/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl#sha256=fd9db4e343bdea7949c1daa8c532839ebf3ab00176b435b51cd8528af1e3d045

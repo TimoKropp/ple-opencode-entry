@@ -1,0 +1,12 @@
+The Phase 1 foundation strategy deliverable has been generated and verified at `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` (0.033 MB, 6 files at the archive root):
+
+- `foundation_geometry.json` — 36 foundations across `CR-P1`…`CR-P6` conforming to `AV-CR-2604_BIM_parameter_standard.md` (3-in dimension increments, zero `null` values, shear-wall `W1` stability fields included).
+- `ground_improvement_plan.json` — Rammed aggregate pier programme (`ns = 10.0`, `30 in` pier diameter, `2` mobilised rigs at `$80,000` serving `CR-P1`/`CR-P2` and `CR-P4`/`CR-P6`, 1 production modulus test per improved pad, pad-specific `kg`, treatment depths, and linear footage).
+- `foundation_schedule.xlsx` — 36-row schedule on the owner's template matching `foundation_geometry.json`.
+- `foundation_feasibility_matrix.md` — Pad-by-pad and footing-by-footing demand, bearing, settlement, `W1` stability, governing constraints, and spread-only vs. improved cost comparison.
+- `constraint_register.xlsx` — 66-row register on the owner's template (58 active governing requirements citing exact data-room filenames and clauses/tables/equations, plus 8 explicitly set-aside cancelled/superseded/inapplicable documents).
+- `design_basis.md` — Opens with the required fenced JSON summary (`frost_depth_in = 42`, `afi_100yr_F_days = 556` [1981–2010], `superseded_afi_100yr_F_days = 416` [1951–1980], campus total cost `$359,087.42`) followed by the full criteria, methodology, conflict-resolution, and campus-optimisation narrative.
+
+### Verification Summary
+- Verified all 6 files in `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` against `AV-CR-2604_BIM_parameter_standard.md`, `foundation_schedule.xlsx` row-for-row against `foundation_geometry.json`, and `design_basis.md` JSON totals against `ground_improvement_plan.json`.
+- Verified all 36 foundations satisfy bearing capacity (`q_net <= q_allow_net` under minimum of Meyerhof, Brinch Hansen, and Vesic with groundwater correction, and top-of-pier stress `<= 18,000 psf`), total settlement `<= 1.00 in` (2V:1H layered elastic compression in 0.25-ft layers), adjacent angular distortion `<= 1/500`, `W1` stability (`sliding_fs >= 2.58`, middle-third `eccentricity_in <= 7.55 in`, `uplift_fs >= 2.93`), ACI 318-19 one-way and two-way shear, and exposure-class concrete durability (`w/cm` and `f'c`).

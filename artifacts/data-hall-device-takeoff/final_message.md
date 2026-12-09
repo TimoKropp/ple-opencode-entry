@@ -1,0 +1,8 @@
+The electrical device takeoff and priced bill of materials for Meridian Data Center — Phase 1, Data Hall 1 has been completed and packaged into `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` containing `takeoff.csv`, `locations.csv`, `bom.csv`, `register.csv`, and `basis.md`.
+
+### Summary of Deliverable
+- **Total Devices (`takeoff.csv`):** 235 devices across 15 active scheduled type marks (`R1`=49, `R2`=8, `R3`=8, `R4`=6, `R5`=32, `R6`=4, `R7`=6, `J1`=33, `P1`=7, `F1`=12, `F2`=4, `F3`=3, `F4`=6, `F5`=30, `D1`=27; unused legend marks `R8`=0, `F6`=0).
+- **Addendum No. 02 & Keyed Notes:** Applied `ADD-02` Item 02-1 in bay `A1` on `E-201` (4 `R1` deleted inside the Revision 2 cloud; 2 `R2` added at the 1st and 2nd positions from the south) and keynotes `<1>` (8 `F1`), `<2>` (28 `R5` across 4 perimeter and 24 in-row CRAH units shown on `A-101`/`M-101`/`A-102`/`E-211`), `<3>` (6 `R7` at `PDU-01`–`PDU-06`), and `<4>` (4 `F1` at egress doors `D-01`, `D-02`, `D-04`, `D-05`).
+- **Unresolved Symbols (`basis.md`, C3 / E-04 / E-04b):** Two square-with-diamond symbols not present in `E-001` (on `E-232` bay `A4` and `E-233` bay `C4`) carry zero quantity and are documented in `basis.md`.
+- **Priced Bill of Materials (`bom.csv`):** 84 attribution rows across 17 catalogue items (priced by each item's own required-quantity band per `price_list_2026Q2.md`, **Basket Total = $18,007.29**), plus 17 `(PURCHASE)`/`(STOCK)` rows including 5% owner spare stock rounded up to whole cartons.
+- **Compliance (`register.csv`):** All 23 clauses (`E-01` through `E-22`) from `criteria/takeoff_criteria_manual.md` are verified and logged, including cross-table consistency across `takeoff.csv`, `locations.csv`, and `bom.csv`.

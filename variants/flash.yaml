@@ -1,0 +1,22 @@
+# Variant: the same harness on Gemini 3.8 Flash (the default until 2026-12-07, cost limits 2.3/2.7).
+# Run with scripts/run_variant.sh flash.
+# opencode: OpenCode CLI (1.19.6) wrapped as a harness; its tools run in the task container
+# through task_mcp.py (see README.md).
+name: opencode-flash
+model_api: google-cloud/gemini-3.8-flash
+install: bash {src}/install.sh
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  # cost and time stop (list prices, all model calls of the session; 0 = off): from SOFT every
+  # task tool result tells the model to finish and answer, from HARD the task tools refuse,
+  # KILL_GRACE_SEC after HARD opencode is stopped
+  BUDGET_SOFT_USD: "2.3"
+  BUDGET_HARD_USD: "2.7"
+  BUDGET_SOFT_SEC: "3000"
+  BUDGET_HARD_SEC: "3600"
+  BUDGET_KILL_GRACE_SEC: "300"
+  # harness skills (skills/) and the required-check gate: 1 = on, 0 = off
+  HARNESS_SKILLS: "0"
+  # code archive (code_archive.py): 1 = the code files the model writes go to the run log
+  # (rebuild them with scripts/extract_code.py), 0 = off
+  HARNESS_CODE_ARCHIVE: "1"
